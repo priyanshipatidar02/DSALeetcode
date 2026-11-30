@@ -23,6 +23,7 @@ This repository will grow as I progress further in **Data Structures & Algorithm
 | [0075-sort-colors](https://github.com/priyanshipatidar02/DSALeetcode/tree/master/0075-sort-colors) |
 | [0118-pascals-triangle](https://github.com/priyanshipatidar02/DSALeetcode/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/priyanshipatidar02/DSALeetcode/tree/master/0119-pascals-triangle-ii) |
+| [0152-maximum-product-subarray](https://github.com/priyanshipatidar02/DSALeetcode/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/priyanshipatidar02/DSALeetcode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/priyanshipatidar02/DSALeetcode/tree/master/0189-rotate-array) |
 | [0229-majority-element-ii](https://github.com/priyanshipatidar02/DSALeetcode/tree/master/0229-majority-element-ii) |
@@ -107,6 +108,7 @@ This repository will grow as I progress further in **Data Structures & Algorithm
 | [0053-maximum-subarray](https://github.com/priyanshipatidar02/DSALeetcode/tree/master/0053-maximum-subarray) |
 | [0118-pascals-triangle](https://github.com/priyanshipatidar02/DSALeetcode/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/priyanshipatidar02/DSALeetcode/tree/master/0119-pascals-triangle-ii) |
+| [0152-maximum-product-subarray](https://github.com/priyanshipatidar02/DSALeetcode/tree/master/0152-maximum-product-subarray) |
 ## Quicksort
 |  |
 | ------- |
