@@ -30,6 +30,7 @@ This repository will grow as I progress further in **Data Structures & Algorithm
 | [0283-move-zeroes](https://github.com/priyanshipatidar02/DSALeetcode/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/priyanshipatidar02/DSALeetcode/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/priyanshipatidar02/DSALeetcode/tree/master/0704-binary-search) |
+| [1357-apply-discount-every-n-orders](https://github.com/priyanshipatidar02/DSALeetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/priyanshipatidar02/DSALeetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Hash Table
 |  |
@@ -39,6 +40,7 @@ This repository will grow as I progress further in **Data Structures & Algorithm
 | [0169-majority-element](https://github.com/priyanshipatidar02/DSALeetcode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/priyanshipatidar02/DSALeetcode/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/priyanshipatidar02/DSALeetcode/tree/master/0268-missing-number) |
+| [1357-apply-discount-every-n-orders](https://github.com/priyanshipatidar02/DSALeetcode/tree/master/1357-apply-discount-every-n-orders) |
 ## Two Pointers
 |  |
 | ------- |
@@ -113,4 +115,8 @@ This repository will grow as I progress further in **Data Structures & Algorithm
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/priyanshipatidar02/DSALeetcode/tree/master/0075-sort-colors) |
+## Design
+|  |
+| ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/priyanshipatidar02/DSALeetcode/tree/master/1357-apply-discount-every-n-orders) |
 <!---LeetCode Topics End-->
