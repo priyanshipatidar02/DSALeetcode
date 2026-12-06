@@ -26,6 +26,7 @@ This repository will grow as I progress further in **Data Structures & Algorithm
 | [0088-merge-sorted-array](https://github.com/priyanshipatidar02/DSALeetcode/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/priyanshipatidar02/DSALeetcode/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/priyanshipatidar02/DSALeetcode/tree/master/0119-pascals-triangle-ii) |
+| [0137-single-number-ii](https://github.com/priyanshipatidar02/DSALeetcode/tree/master/0137-single-number-ii) |
 | [0152-maximum-product-subarray](https://github.com/priyanshipatidar02/DSALeetcode/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/priyanshipatidar02/DSALeetcode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/priyanshipatidar02/DSALeetcode/tree/master/0189-rotate-array) |
@@ -73,6 +74,7 @@ This repository will grow as I progress further in **Data Structures & Algorithm
 ## Bit Manipulation
 |  |
 | ------- |
+| [0137-single-number-ii](https://github.com/priyanshipatidar02/DSALeetcode/tree/master/0137-single-number-ii) |
 | [0268-missing-number](https://github.com/priyanshipatidar02/DSALeetcode/tree/master/0268-missing-number) |
 ## Sorting
 |  |
