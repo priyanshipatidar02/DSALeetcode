@@ -13,6 +13,7 @@ This repository will grow as I progress further in **Data Structures & Algorithm
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/priyanshipatidar02/DSALeetcode/tree/master/0001-two-sum) |
+| [0014-longest-common-prefix](https://github.com/priyanshipatidar02/DSALeetcode/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/priyanshipatidar02/DSALeetcode/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/priyanshipatidar02/DSALeetcode/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/priyanshipatidar02/DSALeetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
@@ -133,4 +134,12 @@ This repository will grow as I progress further in **Data Structures & Algorithm
 |  |
 | ------- |
 | [1357-apply-discount-every-n-orders](https://github.com/priyanshipatidar02/DSALeetcode/tree/master/1357-apply-discount-every-n-orders) |
+## String
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/priyanshipatidar02/DSALeetcode/tree/master/0014-longest-common-prefix) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/priyanshipatidar02/DSALeetcode/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
