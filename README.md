@@ -41,6 +41,7 @@ This repository will grow as I progress further in **Data Structures & Algorithm
 | [0283-move-zeroes](https://github.com/priyanshipatidar02/DSALeetcode/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/priyanshipatidar02/DSALeetcode/tree/master/0485-max-consecutive-ones) |
 | [0540-single-element-in-a-sorted-array](https://github.com/priyanshipatidar02/DSALeetcode/tree/master/0540-single-element-in-a-sorted-array) |
+| [0560-subarray-sum-equals-k](https://github.com/priyanshipatidar02/DSALeetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/priyanshipatidar02/DSALeetcode/tree/master/0704-binary-search) |
 | [1357-apply-discount-every-n-orders](https://github.com/priyanshipatidar02/DSALeetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/priyanshipatidar02/DSALeetcode/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -52,6 +53,7 @@ This repository will grow as I progress further in **Data Structures & Algorithm
 | [0169-majority-element](https://github.com/priyanshipatidar02/DSALeetcode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/priyanshipatidar02/DSALeetcode/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/priyanshipatidar02/DSALeetcode/tree/master/0268-missing-number) |
+| [0560-subarray-sum-equals-k](https://github.com/priyanshipatidar02/DSALeetcode/tree/master/0560-subarray-sum-equals-k) |
 | [1357-apply-discount-every-n-orders](https://github.com/priyanshipatidar02/DSALeetcode/tree/master/1357-apply-discount-every-n-orders) |
 ## Two Pointers
 |  |
@@ -158,4 +160,8 @@ This repository will grow as I progress further in **Data Structures & Algorithm
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/priyanshipatidar02/DSALeetcode/tree/master/0069-sqrtx) |
+## Prefix Sum
+|  |
+| ------- |
+| [0560-subarray-sum-equals-k](https://github.com/priyanshipatidar02/DSALeetcode/tree/master/0560-subarray-sum-equals-k) |
 <!---LeetCode Topics End-->
